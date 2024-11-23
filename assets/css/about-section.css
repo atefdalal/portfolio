@@ -1,0 +1,42 @@
+/* Section About */
+.about-section {
+    flex: 1 1 0%;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    padding: 2rem;
+    border: 2px solid blue;
+    background-color: lightblue;
+    width: 900px;
+    
+}
+
+.about-section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.about-section p {
+    margin-bottom: 1.5rem;
+}
+
+.service-card {
+    background: #f0f4f8;
+    padding: 1rem;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.service-card h3 {
+    color: #4a90e2;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
