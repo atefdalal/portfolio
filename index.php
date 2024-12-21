@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="assets/css/profile-section.css">
     <link rel="stylesheet" href="assets/css/global-styles.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/projects.css">
 </head>
 
 <body>
@@ -20,7 +21,7 @@
         <!-- Section Profile -->
         <aside class="profile-section">
             <img src="assets/icons/profile-icon.png" alt="" class="profile-photo">
-            <h2>Atef Dalal</h2>
+            <h2 id="atefdalal">Atef Dalal</h2>
             <p class="job-title">Étudiant en Cybersécurité, Informatique et Réseau</p>
 
             <div class="social-links">
