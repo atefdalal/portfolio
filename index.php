@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-    
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,19 +10,18 @@
     <link rel="stylesheet" href="assets/css/nav-section.css">
     <link rel="stylesheet" href="assets/css/profile-section.css">
     <link rel="stylesheet" href="assets/css/global-styles.css">
-
 </head>
 
 <body>
-    <div id="vanta-bg"></div> >
+    <div id="vanta-bg"></div>
 
-    <main class="main-container">  
-        <!-- Section 1 : Profile -->
-        <aside class="profile-section">  
+    <main class="main-container">
+        <!-- Section Profile -->
+        <aside class="profile-section">
             <img src="assets/icons/profile-icon.png" alt="" class="profile-photo">
             <h2>Atef Dalal</h2>
-            <p class="job-title">Etudiant en Cybersécurité, Informatique et Réseau</p>
-            
+            <p class="job-title">Étudiant en Cybersécurité, Informatique et Réseau</p>
+
             <div class="social-links">
                 <a href="#"><img src="assets/icons/github-icon.png" alt="github"></a>
                 <a href="#"><img src="assets/icons/linkedin-icon.png" alt="LinkedIn"></a>
@@ -34,55 +33,30 @@
                 <p><strong>Location:</strong> Rosny-sous-bois, France</p>
                 <p><strong>Birthday:</strong> 1er Mai 2005</p>
             </div>
-            
+
             <button class="download-cv-button">Télécharger CV</button>
         </aside>
 
-        <!-- Section 2 : A propos -->
-        <section class="about-section">  
-            <h2>A Propos </h2>
-            <p>
-                - - -- - ---
-                ---
-                ---
-                ---
-            </p>
-
-            <h2>Ce que je fait !</h2>
-            <div class="service-card">
-                <h3> </h3>
-                <p> </p>
-            </div>
-            <div class="service-card">
-                <h3> </h3>
-                <p> </p>
-            </div>
-            <div class="service-card">
-                <h3> </h3>
-                <p> </p>
-            </div>
-            <div class="service-card">
-                <h3>  </h3>
-                <p> </p>
-            </div>
+        <!-- Section Main Content -->
+        <section class="asbout-section">
+            <?php include 'routes.php'; ?>
         </section>
 
-        <aside id="side-nav"> 
+        <!-- Section Navigation -->
+        <aside id="side-nav">
             <div class="nav-links">
-                <a href="#projects">Projects</a>
-                <a href="#about">About</a>
-                <a href="#contact">Contact</a>
-                <a href="#skills">Skills</a>
+                <a href="index.php?page=about">About</a>
+                <a href="index.php?page=projects">Projects</a>
+                <a href="index.php?page=skills">Skills</a>
+                <a href="index.php?page=skills">Experiences</a>
+                <a href="index.php?page=contact">Contact</a>
             </div>
         </aside>
     </main>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <!--<script src="https://cdn.rawgit.com/tengbao/vanta/master/dist/vanta.net.min.js"></script>-->
     <script src="assets/js/script.js"></script>
     <script src="assets/js/vanta.js"></script>
-
-
 </body>
+
 </html>
-    

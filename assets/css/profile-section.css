@@ -48,7 +48,7 @@ h2 {
     margin-bottom: 5px;
 }
 
-.download-cv {
+.download-cv-button {
     display: inline-block;
     margin-top: 1.5rem;
     padding: 0.5rem 1.5rem;
@@ -60,13 +60,19 @@ h2 {
     transition: background 0.3s;
 }
 
-.download-cv:hover {
+.download-cv-button:hover {
     background: #357ab8;
 }
 
 /*-------------------------------*/
 .contact-info {
-    background-color: #4a90e2;
+    background-color: #d0dae4;
     border-radius: 5px;
+    padding: 15px; 
 }
 
+.contact-info p {
+    margin-bottom: 20px; 
+    background-color: rgb(141, 141, 141);
+    border-radius: 5px;
+}
