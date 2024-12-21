@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="assets/css/nav-section.css">
     <link rel="stylesheet" href="assets/css/profile-section.css">
     <link rel="stylesheet" href="assets/css/global-styles.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
 </head>
 
 <body>
@@ -38,17 +39,16 @@
         </aside>
 
         <!-- Section Main Content -->
-        <section class="asbout-section">
+        <section class="main-section">
             <?php include 'routes.php'; ?>
         </section>
 
         <!-- Section Navigation -->
         <aside id="side-nav">
             <div class="nav-links">
-                <a href="index.php?page=about">About</a>
-                <a href="index.php?page=projects">Projects</a>
-                <a href="index.php?page=skills">Skills</a>
-                <a href="index.php?page=skills">Experiences</a>
+                <a href="index.php?page=about">Profil</a>
+                <a href="index.php?page=projects">Projets</a>
+                <a href="index.php?page=skills">Expériences</a>
                 <a href="index.php?page=contact">Contact</a>
             </div>
         </aside>

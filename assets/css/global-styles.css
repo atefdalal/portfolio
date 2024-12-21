@@ -35,63 +35,24 @@ body {
   box-sizing: border-box;
 }
 
-/*---------------------------------------------------------------------------------------------------------------------------*/
-/***************************************************** RESPONSIVE ************************************************************/
-/*---------------------------------------------------------------------------------------------------------------------------*/
-
-@media (max-width: 992px) {
-  .main-container {
-    flex-direction: column;
-    flex-wrap: wrap;
-    padding: 1rem;
-  }
-
-  .profile-photo {
-    width: 120px;
-    height: 120px;
-    max-width: 100%;
-    max-height: 120px;
-  }
-
-  .asbout-section {
-    width: 100%;
-    max-width: 350px;
-  }
+/* Section About */
+.main-section {
+  flex: 1 1 0%;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  padding: 2rem;
+  border: 2px solid blue;
+  background-color: lightblue;
+  width: 900px;
 }
 
-@media (max-width: 600px) {
-  .main-container {
-    padding: 0.5rem;
-  }
-
-  .profile-photo {
-    width: 100px;
-    height: 100px;
-    max-width: 100%;
-    max-height: 100px;
-  }
-
-  .asbout-section {
-    width: 90%;
-    max-width: 320px;
-    padding: 0.5rem;
-  }
+.main-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #333;
 }
 
-@media (max-width: 480px) {
-  .main-container {
-    padding: 1rem;
-  }
-
-  .profile-photo {
-    width: 80px;
-    height: 80px;
-    max-width: 100%;
-    max-height: 80px;
-  }
-
-  .asbout-section {
-    width: 100%;
-    padding: 0.9rem;
-  }
+.main-section p {
+  margin-bottom: 1.5rem;
 }
