@@ -30,10 +30,42 @@
             </div>
 
             <div class="contact-info">
-                <p><strong>Phone:</strong> +33 07 68 08 02 03</p>
-                <p><strong>Email:</strong> atef.dalal2005@mail.com</p>
-                <p><strong>Location:</strong> Rosny-sous-bois, France</p>
-                <p><strong>Birthday:</strong> 1er Mai 2005</p>
+                <div class="info-item">
+                    <p class="label">Téléphone</p>
+                    <div class="info-content">
+                        <div class="icon">
+                            <img src="assets/icons/github-icon.png" alt="Phone Icon">
+                        </div>
+                        <p>+33 07 68 08 02 03</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <p class="label">Email</p>
+                    <div class="info-content">
+                        <div class="icon">
+                            <img src="assets/icons/github-icon.png" alt="Email Icon">
+                        </div>
+                        <p>atef.dalal2005@mail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <p class="label">Location</p>
+                    <div class="info-content">
+                        <div class="icon">
+                            <img src="assets/icons/github-icon.png" alt="Location Icon">
+                        </div>
+                        <p>Rosny-sous-bois, France</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <p class="label">Anniversaire</p>
+                    <div class="info-content">
+                        <div class="icon">
+                            <img src="assets/icons/github-icon.png" alt="Birthday Icon">
+                        </div>
+                        <p>1er Mai 2005</p>
+                    </div>
+                </div>
             </div>
 
             <button class="download-cv-button">Télécharger CV</button>
@@ -56,6 +88,7 @@
     </main>
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!--<script src="https://cdn.rawgit.com/tengbao/vanta/master/dist/vanta.net.min.js"></script>-->
     <script src="assets/js/script.js"></script>
     <script src="assets/js/vanta.js"></script>
 </body>
