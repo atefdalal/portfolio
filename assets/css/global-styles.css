@@ -16,15 +16,14 @@ body {
   line-height: 1.6;
 }
 
-/* Conteneur Principal */
 .main-container {
   display: flex;
-  flex-wrap: nowrap; /* Empêche le retour à la ligne des éléments */
+  flex-wrap: nowrap;
   padding: 2rem;
   gap: 2rem;
   max-width: 1400px;
   margin: auto;
-  transform: scale(0.9);
+  transform: scale(1);
   border: 2px solid red;
 }
 
@@ -35,7 +34,6 @@ body {
   box-sizing: border-box;
 }
 
-/* Section About */
 .main-section {
   flex: 1 1 0%;
   background: #fff;
@@ -44,7 +42,8 @@ body {
   padding: 2rem;
   border: 2px solid blue;
   background-color: lightblue;
-  width: 900px;
+  width: 80%; /* Ajuster la largeur en pourcentage */
+  max-width: 900px; /* Limiter la largeur max à 900px */
 }
 
 .main-section h2 {

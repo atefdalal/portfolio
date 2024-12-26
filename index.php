@@ -39,6 +39,7 @@
                         <p>+33 07 68 08 02 03</p>
                     </div>
                 </div>
+                <hr>
                 <div class="info-item">
                     <p class="label">Email</p>
                     <div class="info-content">
@@ -48,6 +49,7 @@
                         <p>atef.dalal2005@mail.com</p>
                     </div>
                 </div>
+                <hr>
                 <div class="info-item">
                     <p class="label">Location</p>
                     <div class="info-content">
@@ -57,6 +59,7 @@
                         <p>Rosny-sous-bois, France</p>
                     </div>
                 </div>
+                <hr>
                 <div class="info-item">
                     <p class="label">Anniversaire</p>
                     <div class="info-content">
@@ -69,9 +72,7 @@
             </div>
 
             <button class="download-cv-button">Télécharger CV</button>
-        </aside>
-
-        <!-- Section Main Content -->
+        </aside> <!-- Section Main Content -->
         <section class="main-section">
             <?php include 'routes.php'; ?>
         </section>
@@ -79,7 +80,7 @@
         <!-- Section Navigation -->
         <aside id="side-nav">
             <div class="nav-links">
-                <a href="index.php?page=about">Profil</a>
+                <a href="index.php?page=home">Profil</a>
                 <a href="index.php?page=projects">Projets</a>
                 <a href="index.php?page=skills">Expériences</a>
                 <a href="index.php?page=contact">Contact</a>
