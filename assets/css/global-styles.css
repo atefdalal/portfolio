@@ -24,6 +24,7 @@ body {
   max-width: 1400px;
   margin: auto;
   transform: scale(1);
+  /*margin-top: 10vh; /*-- TO DOOOOOOOOOOOOOOOOOOOOOOO*/
   border: 2px solid red;
 }
 
@@ -44,14 +45,4 @@ body {
   background-color: lightblue;
   width: 80%; /* Ajuster la largeur en pourcentage */
   max-width: 900px; /* Limiter la largeur max à 900px */
-}
-
-.main-section h2 {
-  font-size: 1.8rem;
-  margin-bottom: 1rem;
-  color: #333;
-}
-
-.main-section p {
-  margin-bottom: 1.5rem;
 }

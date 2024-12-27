@@ -1,0 +1,82 @@
+/* Titre principal */
+.parcours-section h2 {
+  margin-bottom: 30px;
+}
+
+.parcours-card-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.parcours-experiences,
+.parcours-education {
+  width: 48%;
+  border-radius: 8px;
+  padding: 5px;
+}
+
+.parcours-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.parcours-title h3 {
+  margin: 0;
+}
+
+.parcours-title-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.parcours-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.parcours-card {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  background-color: #fafafa;
+  border-radius: 8px;
+  box-shadow: 0 1px 8px rgba(0, 0, 0, 0.1);
+}
+
+.parcours-card-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.parcours-card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.parcours-card-content h2 {
+  font-size: 17px;
+  margin: 0;
+  color: #333;
+}
+
+.parcours-card-content p {
+  font-size: 1rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+  .parcours-card-container {
+    flex-direction: column;
+  }
+
+  .parcours-experiences,
+  .parcours-education {
+    width: 100%;
+  }
+}

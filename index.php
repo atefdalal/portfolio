@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
     <link rel="stylesheet" href="assets/css/animated-background.css">
-    <link rel="stylesheet" href="assets/css/about-section.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+    <link rel="stylesheet" href="assets/css/parcours.css">
     <link rel="stylesheet" href="assets/css/nav-section.css">
     <link rel="stylesheet" href="assets/css/profile-section.css">
     <link rel="stylesheet" href="assets/css/global-styles.css">
@@ -73,6 +74,7 @@
 
             <button class="download-cv-button">Télécharger CV</button>
         </aside> <!-- Section Main Content -->
+
         <section class="main-section">
             <?php include 'routes.php'; ?>
         </section>
@@ -80,9 +82,9 @@
         <!-- Section Navigation -->
         <aside id="side-nav">
             <div class="nav-links">
-                <a href="index.php?page=home">Profil</a>
+                <a href="index.php?page=about">Profil</a>
+                <a href="index.php?page=parcours">Parcours</a>
                 <a href="index.php?page=projects">Projets</a>
-                <a href="index.php?page=skills">Expériences</a>
                 <a href="index.php?page=contact">Contact</a>
             </div>
         </aside>
