@@ -42,7 +42,7 @@
                     <span>Projets</span>
                 </a>
                 <a href="index.php?page=contact">
-                    <img src="assets/icons/phone-icon.png" alt="Contact Icon">
+                    <img src="assets/icons/contact-icon.png" alt="Contact Icon">
                     <span>Contact</span>
                 </a>
             </div>

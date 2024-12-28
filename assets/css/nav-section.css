@@ -1,10 +1,15 @@
 #side-nav {
   position: sticky;
   top: 20px;
-  background-color: #f9fbfd;
-  border-radius: 8px;
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #e6e9ee
+  ); /* Gradient pour plus de profondeur */
+  border-radius: 12px;
   padding: 1rem;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  box-shadow: inset -8px -8px 16px rgba(255, 255, 255, 0.6),
+    inset 8px 8px 16px rgba(0, 0, 0, 0.1), 0 10px 25px rgba(0, 0, 0, 0.2); /* Ajout d'ombres 3D */
   text-align: center;
   height: 500px;
 }
@@ -14,26 +19,47 @@
   display: flex;
   flex-direction: column;
   align-items: center; /* Centre l'icône et le texte */
-  color: #333;
+  color: #4a4a4a;
   padding: 0.8rem 1rem;
-  margin: 0.5rem 0;
+  margin: 1rem 0; /* Espacement entre les éléments */
   text-decoration: none;
   font-weight: bold;
-  transition: background 0.3s;
+  border: 2px solid #d6d9df; /* Ajoute une bordure fine */
+  border-radius: 8px; /* Coins légèrement arrondis */
+  background: linear-gradient(135deg, #f7f8fc, #e6e9ee);
+  box-shadow: -4px -4px 8px rgba(255, 255, 255, 0.6),
+    4px 4px 8px rgba(0, 0, 0, 0.1); /* Effet d'élévation 3D */
+  transition: background 0.4s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .nav-links a img {
-  width: 40px; /* Taille des icônes */
+  width: 40px;
   height: 40px;
-  margin-bottom: 8px; /* Espacement entre l'icône et le texte */
+  margin-bottom: 8px;
+  transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: -2px -2px 4px rgba(255, 255, 255, 0.8),
+    2px 2px 4px rgba(0, 0, 0, 0.2); /* Animation d'icône */
+  border-radius: 50%;
 }
 
 .nav-links a span {
-  font-size: 14px; /* Taille du texte */
+  font-size: 14px;
+  color: inherit;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
-  background-color: #4a90e2;
+  background: linear-gradient(135deg, #4a90e2, #3b78c8);
   color: #fff;
-  border-radius: 4px;
+  transform: translateY(-4px) scale(1.03); /* Moins de translation et d'échelle */
+  box-shadow: -4px -4px 10px rgba(255, 255, 255, 0.6),
+    4px 4px 10px rgba(0, 0, 0, 0.2), 0 8px 18px rgba(0, 0, 0, 0.3); /* Moins de flottement */
+}
+
+.nav-links a:hover img {
+  transform: scale(1.1) rotate(5deg); /* Moins de zoom et de rotation */
+  filter: brightness(1.2); /* Moins d'intensité */
+  box-shadow: -3px -3px 6px rgba(255, 255, 255, 0.9),
+    3px 3px 6px rgba(0, 0, 0, 0.3); /* Ombre plus subtile */
 }
