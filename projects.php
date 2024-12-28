@@ -1,4 +1,6 @@
 <section class="project-section">
+    <h2>Mes projets </h2>
+
     <div class="cards-container">
         <div class="menu-card">
             <img src="assets/images/test.png" alt="Projet 1" class="card-image">
