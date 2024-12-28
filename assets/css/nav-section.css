@@ -1,6 +1,6 @@
 #side-nav {
   position: sticky;
-  top: 20px; /* Même espacement que pour la section profil */
+  top: 20px;
   background-color: #f9fbfd;
   border-radius: 8px;
   padding: 1rem;
@@ -11,14 +11,25 @@
 
 /* Style des liens dans la navigation */
 .nav-links a {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centre l'icône et le texte */
   color: #333;
   padding: 0.8rem 1rem;
   margin: 0.5rem 0;
-  margin-bottom: 20px; /* Ajoute un espace entre les liens */
   text-decoration: none;
   font-weight: bold;
   transition: background 0.3s;
+}
+
+.nav-links a img {
+  width: 40px; /* Taille des icônes */
+  height: 40px;
+  margin-bottom: 8px; /* Espacement entre l'icône et le texte */
+}
+
+.nav-links a span {
+  font-size: 14px; /* Taille du texte */
 }
 
 .nav-links a:hover {

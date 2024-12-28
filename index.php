@@ -29,10 +29,22 @@
 
         <aside id="side-nav">
             <div class="nav-links">
-                <a href="index.php?page=about">Profil</a>
-                <a href="index.php?page=parcours">Parcours</a>
-                <a href="index.php?page=projects">Projets</a>
-                <a href="index.php?page=contact">Contact</a>
+                <a href="index.php?page=about">
+                    <img src="assets/icons/user-icon.png" alt="Profil Icon">
+                    <span>Profil</span>
+                </a>
+                <a href="index.php?page=parcours">
+                    <img src="assets/icons/education-icon.png" alt="Parcours Icon">
+                    <span>Parcours</span>
+                </a>
+                <a href="index.php?page=projects">
+                    <img src="assets/icons/projects-icon.png" alt="Projets Icon">
+                    <span>Projets</span>
+                </a>
+                <a href="index.php?page=contact">
+                    <img src="assets/icons/phone-icon.png" alt="Contact Icon">
+                    <span>Contact</span>
+                </a>
             </div>
         </aside>
     </main>
