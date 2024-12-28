@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="assets/css/animated-background.css">
     <link rel="stylesheet" href="assets/css/about.css">
     <link rel="stylesheet" href="assets/css/parcours.css">
+    <link rel="stylesheet" href="assets/css/contact.css">
     <link rel="stylesheet" href="assets/css/nav-section.css">
     <link rel="stylesheet" href="assets/css/profile-section.css">
     <link rel="stylesheet" href="assets/css/global-styles.css">

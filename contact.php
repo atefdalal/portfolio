@@ -4,21 +4,18 @@
         <div class="form-group">
             <input type="text" id="name" name="name" placeholder=" " required>
             <label for="name">Nom</label>
-            <div class="input-highlight"></div>
 
         </div>
 
         <div class="form-group">
             <input type="email" id="email" name="email" placeholder=" " required>
             <label for="email">Email</label>
-            <div class="input-highlight"></div>
 
         </div>
 
         <div class="form-group">
             <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
             <label for="message">Message</label>
-            <div class="input-highlight"></div>
 
         </div>
 

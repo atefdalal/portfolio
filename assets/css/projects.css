@@ -1,20 +1,56 @@
+/* Animation fadeIn pour le titre */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animation scaleUp pour les cartes */
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Animation slideUp pour les cartes */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Section des projets */
 .project-section {
   max-width: 1200px;
   margin: 0 auto;
   padding: 5px;
   padding-top: -10px;
   font-family: Arial, sans-serif;
-}
-
-.menu-card img {
-  padding: 5px;
-  border-radius: 10px;
+  opacity: 0;
+  animation: fadeIn 1.5s ease-out forwards; /* Animation fadeIn pour la section */
 }
 
 .project-section h2 {
   font-size: 24px;
   margin-bottom: 10px;
   color: #333;
+  opacity: 0;
+  animation: fadeIn 1.5s ease-out 0.2s forwards; /* Animation fadeIn pour le titre */
 }
 
 .cards-container {
@@ -22,11 +58,12 @@
   gap: 20px;
   justify-content: center;
   flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeIn 1.5s ease-out 0.4s forwards; /* Animation fadeIn pour le conteneur des cartes */
 }
 
 .menu-card {
   flex: 1 1 calc(50% - 20px);
-  /* 50% width with a gap */
   max-width: 500px;
   border: 1px solid #e0e0e0;
   border-radius: 10px;
@@ -36,6 +73,8 @@
   display: flex;
   flex-direction: column;
   text-align: center;
+  opacity: 0;
+  animation: scaleUp 1s ease-out forwards; /* Animation scaleUp pour chaque carte */
 }
 
 .card-image {
@@ -71,6 +110,24 @@
   text-decoration: underline;
 }
 
+/* Animation différée pour chaque carte */
+.menu-card:nth-child(1) {
+  animation-delay: 0.6s;
+}
+
+.menu-card:nth-child(2) {
+  animation-delay: 0.8s;
+}
+
+.menu-card:nth-child(3) {
+  animation-delay: 1s;
+}
+
+.menu-card:nth-child(4) {
+  animation-delay: 1.2s;
+}
+
+/* Responsive : affichage vertical sur mobile */
 @media (max-width: 768px) {
   .menu-card {
     flex: 1 1 100%;
