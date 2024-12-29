@@ -26,6 +26,7 @@
 .parcours-section h2 {
   margin-bottom: 30px;
   opacity: 0;
+  font-size: 22px;
   animation: fadeIn 1s ease-out forwards; /* Animation fadeIn */
 }
 

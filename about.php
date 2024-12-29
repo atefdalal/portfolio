@@ -6,7 +6,7 @@
         je cherche à approfondir mes compétences et contribuer à des projets techniques innovants.
     </p>
 
-    <h2>Ce que je fais !</h2>
+    <h2>Domaine d'activité</h2>
     <div class="home-services-card-container">
         <!-- Première carte -->
         <div class="services-card">
