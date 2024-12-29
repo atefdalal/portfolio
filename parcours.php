@@ -5,12 +5,12 @@
         <!-- Section Expériences -->
         <div class="parcours-experiences">
             <div class="parcours-title">
-                <img src="assets/icons/github-icon.png" alt="Icône Expérience" class="parcours-title-icon">
+                <img src="assets/icons/experiances-icon.png" alt="Icône Expérience" class="parcours-title-icon">
                 <h3>Expériences</h3>
             </div>
             <div class="parcours-cards">
                 <div class="parcours-card">
-                    <img src="assets/icons/github-icon.png" alt="Icône Github" class="parcours-card-icon">
+                    <img src="assets/icons/educations-icon.png" alt="Icône Github" class="parcours-card-icon">
                     <div class="parcours-card-content">
                         <h2>Développeur Full Stack</h2>
                         <p>
@@ -20,7 +20,7 @@
                 </div>
 
                 <div class="parcours-card">
-                    <img src="assets/icons/security-icon.png" alt="Icône Sécurité" class="parcours-card-icon">
+                    <img src="assets/icons/educations-icon.png" alt="Icône Sécurité" class="parcours-card-icon">
                     <div class="parcours-card-content">
                         <h2>Expert en Cybersécurité</h2>
                         <p>
@@ -34,7 +34,7 @@
         <!-- Section Éducation -->
         <div class="parcours-education">
             <div class="parcours-title">
-                <img src="assets/icons/github-icon.png" alt="Icône Education" class="parcours-title-icon">
+                <img src="assets/icons/educations-icon.png" alt="Icône Education" class="parcours-title-icon">
                 <h3>Éducation</h3>
             </div>
             <div class="parcours-cards">

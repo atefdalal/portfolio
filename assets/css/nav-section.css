@@ -1,44 +1,39 @@
 #side-nav {
   position: sticky;
   top: 20px;
-  background: linear-gradient(
-    145deg,
-    #ffffff,
-    #e6e9ee
-  ); /* Gradient pour plus de profondeur */
+  background: linear-gradient(145deg, #ffffff, #e6e9ee);
   border-radius: 12px;
-  padding: 1rem;
+  padding: 0.9rem;
   box-shadow: inset -8px -8px 16px rgba(255, 255, 255, 0.6),
-    inset 8px 8px 16px rgba(0, 0, 0, 0.1), 0 10px 25px rgba(0, 0, 0, 0.2); /* Ajout d'ombres 3D */
+    inset 8px 8px 16px rgba(0, 0, 0, 0.1), 0 10px 25px rgba(0, 0, 0, 0.2);
   text-align: center;
   height: 500px;
 }
 
-/* Style des liens dans la navigation */
 .nav-links a {
   display: flex;
   flex-direction: column;
-  align-items: center; /* Centre l'icône et le texte */
+  align-items: center;
   color: #4a4a4a;
   padding: 0.8rem 1rem;
-  margin: 1rem 0; /* Espacement entre les éléments */
+  margin: 0.9rem 0;
   text-decoration: none;
   font-weight: bold;
-  border: 2px solid #d6d9df; /* Ajoute une bordure fine */
-  border-radius: 8px; /* Coins légèrement arrondis */
+  border: 2px solid #d6d9df;
+  border-radius: 8px;
   background: linear-gradient(135deg, #f7f8fc, #e6e9ee);
   box-shadow: -4px -4px 8px rgba(255, 255, 255, 0.6),
-    4px 4px 8px rgba(0, 0, 0, 0.1); /* Effet d'élévation 3D */
-  transition: background 0.4s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    4px 4px 8px rgba(0, 0, 0, 0.1);
+  transition: background 0.5s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .nav-links a img {
   width: 40px;
   height: 40px;
   margin-bottom: 8px;
-  transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease;
-  box-shadow: -2px -2px 4px rgba(255, 255, 255, 0.8),
-    2px 2px 4px rgba(0, 0, 0, 0.2); /* Animation d'icône */
+  transition: transform 0.5s ease, filter 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0px 0px 0px rgba(255, 255, 255, 0.8),
+    0px 0px 0px rgba(0, 0, 0, 0.2);
   border-radius: 50%;
 }
 
@@ -52,14 +47,14 @@
 .nav-links a:hover {
   background: linear-gradient(135deg, #4a90e2, #3b78c8);
   color: #fff;
-  transform: translateY(-4px) scale(1.03); /* Moins de translation et d'échelle */
+  transform: translateY(-1px) scale(1.01); /* Très léger mouvement et zoom */
   box-shadow: -4px -4px 10px rgba(255, 255, 255, 0.6),
-    4px 4px 10px rgba(0, 0, 0, 0.2), 0 8px 18px rgba(0, 0, 0, 0.3); /* Moins de flottement */
+    4px 4px 10px rgba(0, 0, 0, 0.2), 0 8px 18px rgba(0, 0, 0, 0.3);
 }
 
 .nav-links a:hover img {
-  transform: scale(1.1) rotate(5deg); /* Moins de zoom et de rotation */
-  filter: brightness(1.2); /* Moins d'intensité */
+  transform: scale(1.03) rotate(5deg); /* Icône légèrement zoomée */
+  filter: brightness(1.05); /* Effet de luminosité très doux */
   box-shadow: -3px -3px 6px rgba(255, 255, 255, 0.9),
-    3px 3px 6px rgba(0, 0, 0, 0.3); /* Ombre plus subtile */
+    3px 3px 6px rgba(0, 0, 0, 0.3);
 }
