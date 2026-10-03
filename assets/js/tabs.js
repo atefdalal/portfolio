@@ -43,17 +43,12 @@ document.addEventListener('DOMContentLoaded', () => {
             e.preventDefault();
             const targetId = link.getAttribute('data-target');
 
-            // 1. Masque tous les onglets
             tabs.forEach(tab => tab.style.display = 'none');
-            // 2. Affiche l'onglet ciblé
             document.getElementById(targetId).style.display = 'block';
 
-            // 3. Met à jour la classe "active" sur le menu
             links.forEach(l => l.classList.remove('active'));
             link.classList.add('active');
 
-            // NOUVEAU : Fait glisser la page doucement vers la section centrale
-            // Uniquement si on est sur un petit écran (téléphone/tablette)
             if (window.innerWidth <= 992) {
                 document.querySelector('.main-section').scrollIntoView({ 
                     behavior: 'smooth', 
