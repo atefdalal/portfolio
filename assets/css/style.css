@@ -573,6 +573,5 @@ hr {
 @media (max-width: 480px) {
   .main-container { padding: 0.5rem; }
   .contact-button { width: 100%; }
-  .label { margin-left: 30px; }
   .contact-title { font-size: 24px; }
-}
+} 
