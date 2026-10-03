@@ -5,306 +5,223 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Atef Dalal | Portfolio</title>
-    <link rel="stylesheet" href="assets/css/animated-background.css">
-    <link rel="stylesheet" href="assets/css/about.css">
-    <link rel="stylesheet" href="assets/css/parcours.css">
-    <link rel="stylesheet" href="assets/css/contact.css">
-    <link rel="stylesheet" href="assets/css/nav-section.css">
-    <link rel="stylesheet" href="assets/css/profile-section.css">
-    <link rel="stylesheet" href="assets/css/global-styles.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
-    <link rel="stylesheet" href="assets/css/projects.css">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
 <body>
     <div id="vanta-bg"></div>
 
     <main class="main-container">
-        <!-- Colonne profil gauche : colle ici le contenu de profile.php -->
+        <!-- Colonne profil gauche -->
         <div id="profile-container">
-        <aside class="profile-section">
-            <img src="assets/icons/profile-icon.png" alt="" class="profile-photo">
-            <h2 id="atefdalal">Atef Dalal</h2>
-            <p class="job-title">Étudiant en Cybersécurité, Informatique et Réseau</p>
+            <aside class="profile-section">
+                <img src="assets/icons/profile-icon.png" alt="Photo de profil Atef" class="profile-photo">
+                <h2 id="atefdalal">Atef Dalal</h2>
+                <p class="job-title">Étudiant Ingénieur à l'ESIEE Paris</p>
 
-            <div class="social-links">
-                <a href="#"><img src="assets/icons/github-icon.png" alt="github"></a>
-                <a href="#"><img src="assets/icons/linkedin-icon.png" alt="LinkedIn"></a>
-            </div>
+                <div class="social-links">
+                    <a href="#"><img src="assets/icons/github-icon.png" alt="Github"></a>
+                    <a href="#"><img src="assets/icons/linkedin-icon.png" alt="LinkedIn"></a>
+                </div>
 
-            <div class="contact-info">
-                <div class="info-item">
-                    <p class="label">Téléphone</p>
-                    <div class="info-content">
-                        <div class="icon">
-                            <img src="assets/icons/phone-icon.png" alt="Phone Icon">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <p class="label">Téléphone</p>
+                        <div class="info-content">
+                            <div class="icon">
+                                <img src="assets/icons/phone-icon.png" alt="Téléphone">
+                            </div>
+                            <p>+33 07 68 08 02 03</p>
                         </div>
-                        <p>+33 07 68 08 02 03</p>
+                    </div>
+                    <hr>
+                    <div class="info-item">
+                        <p class="label">Email</p>
+                        <div class="info-content">
+                            <div class="icon">
+                                <img src="assets/icons/mail-icon.png" alt="Email">
+                            </div>
+                            <p>atef.dalal2005@mail.com</p>
+                        </div>
+                    </div>
+                    <hr>
+                    <div class="info-item">
+                        <p class="label">Location</p>
+                        <div class="info-content">
+                            <div class="icon">
+                                <img src="assets/icons/location-icon.png" alt="Localisation" class="location-icon">
+                            </div>
+                            <p>Rosny-sous-bois, France</p>
+                        </div>
                     </div>
                 </div>
-                <hr>
-                <div class="info-item">
-                    <p class="label">Email</p>
-                    <div class="info-content">
-                        <div class="icon">
-                            <img src="assets/icons/mail-icon.png" alt="Email Icon">
-                        </div>
-                        <p>atef.dalal2005@mail.com</p>
-                    </div>
-                </div>
-                <hr>
-                <div class="info-item">
-                    <p class="label">Location</p>
-                    <div class="info-content">
-                        <div class="icon">
-                            <img src="assets/icons/location-icon.png" alt="Location Icon" class="location-icon">
-                        </div>
-                        <p>Rosny-sous-bois, France</p>
-                    </div>
-                </div>
-            </div>
-            <button class="download-cv-button">Télécharger CV</button>
-        </aside> <!-- Section Main Content -->        </div>
+            </aside>
+        </div>
 
-        <!-- Colonne centrale : les 4 onglets réunis -->
+        <!-- Colonne centrale : les onglets -->
         <section class="main-section">
+            
+            <!-- Onglet : À propos + Parcours fusionnés -->
             <div id="tab-about" class="tab-content">
-<section class="about-section">
-    <h2>A Propos</h2>
-    <p>
-        Je suis un étudiant en BTS Cybersécurité et Réseaux passionné par la sécurité informatique et le développement web.
-        Avec plus de 30 semaines de stage et 4 expériences concrètes dans des environnements professionnels,
-        je cherche à approfondir mes compétences et contribuer à des projets techniques innovants.
-    </p>
+                
+                <!-- Partie 1 : À Propos et Domaines -->
+                <section class="about-section">
+                    <h2>A Propos</h2>
+                    <p>
+                        Je suis un étudiant en BTS Cybersécurité et Réseaux passionné par la sécurité informatique et le développement web.
+                        Avec plus de 30 semaines de stage et 4 expériences concrètes dans des environnements professionnels,
+                        je cherche à approfondir mes compétences et contribuer à des projets techniques innovants.
+                    </p>
+                </section>
 
-    <h2>Domaines d'activité</h2>
-    <div class="home-services-card-container">
-        <!-- Première carte -->
-        <div class="services-card">
-            <img src="assets/icons/github-icon.png" alt="Icone Github" class="services-card-icon">
-            <div class="services-card-content">
-                <h2>Développeur Full Stack</h2>
-                <p>
-                    Création et fsdfdsfsdgestion d'applications web performantes et dynamiques avec des technologies modernes.
-                </p>
-            </div>
-        </div>
+                <!-- Partie 2 : Le Parcours (ajouté ici) -->
+                <section class="parcours-section" style="margin-top: 40px;">
+                    <h2>Mon parcours</h2>
 
-        <!-- Deuxième carte -->
-        <div class="services-card">
-            <img src="assets/icons/security-icon.png" alt="Icone Sécurité" class="services-card-icon">
-            <div class="services-card-content">
-                <h2>Expert en Cybersécurité</h2>
-                <p>
-                    Audit et protection des réseaux, an
-                </p>
-            </div>
-        </div>
+                    <div class="parcours-card-container">
+                        <div class="parcours-experiences">
+                            <div class="parcours-title">
+                                <img src="assets/icons/experiances-icon.png" alt="Expérience" class="parcours-title-icon">
+                                <h3>Expériences</h3>
+                            </div>
+                            <div class="parcours-cards">
+                                <div class="parcours-card">
+                                    <img src="assets/icons/educations-icon.png" alt="Dev" class="parcours-card-icon">
+                                    <div class="parcours-card-content">
+                                        <h2>Développeur Full Stack</h2>
+                                        <p>Création et gestion d'applications web performantes et dynamiques avec des technologies modernes.</p>
+                                    </div>
+                                </div>
 
-        <!-- Troisième carte -->
-        <div class="services-card">
-            <img src="assets/icons/security-icon.png" alt="Icone Sécurité" class="services-card-icon">
-            <div class="services-card-content">
-                <h2>Formateur en IT</h2>
-                <p>
-                    Aide et accompagnement pour les débutants et professionnels en informatique et cybersécurité.
-                </p>
-            </div>
-        </div>
+                                <div class="parcours-card">
+                                    <img src="assets/icons/educations-icon.png" alt="Sécurité" class="parcours-card-icon">
+                                    <div class="parcours-card-content">
+                                        <h2>Expert en Cybersécurité</h2>
+                                        <p>Audit et protection des réseaux, analyse de la sécurité.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
 
-        <!-- Quatrième carte -->
-        <div class="services-card">
-            <img src="assets/icons/security-icon.png" alt="Icone Sécurité" class="services-card-icon">
-            <div class="services-card-content">
-                <h2>Consultant Réseau</h2>
-                <p>
-                    Planification, mise en place et gestion des infrastructures réseau sécurisées.
-                </p>
-            </div>
-        </div>
-    </div>
-</section>            </div>
+                        <div class="parcours-education">
+                            <div class="parcours-title">
+                                <img src="assets/icons/educations-icon.png" alt="Education" class="parcours-title-icon">
+                                <h3>Éducation</h3>
+                            </div>
+                            <div class="parcours-cards">
+                                <div class="parcours-card">
+                                    <img src="assets/icons/github-icon.png" alt="BTS" class="parcours-card-icon">
+                                    <div class="parcours-card-content">
+                                        <h2>BTS Cybersécurité</h2>
+                                        <p>Formation en cybersécurité, réseau et développement web.</p>
+                                    </div>
+                                </div>
 
-            <div id="tab-parcours" class="tab-content" style="display: none;">
-<section class="parcours-section">
-    <h2>Mon parcours</h2>
-
-    <div class="parcours-card-container">
-        <!-- Section Expériences -->
-        <div class="parcours-experiences">
-            <div class="parcours-title">
-                <img src="assets/icons/experiances-icon.png" alt="Icône Expérience" class="parcours-title-icon">
-                <h3>Expériences</h3>
-            </div>
-            <div class="parcours-cards">
-                <div class="parcours-card">
-                    <img src="assets/icons/educations-icon.png" alt="Icône Github" class="parcours-card-icon">
-                    <div class="parcours-card-content">
-                        <h2>Développeur Full Stack</h2>
-                        <p>
-                            Création et gestion d'applications web performantes et dynamiques avec des technologies modernes.
-                        </p>
+                                <div class="parcours-card">
+                                    <img src="assets/icons/github-icon.png" alt="Bac" class="parcours-card-icon">
+                                    <div class="parcours-card-content">
+                                        <h2>Baccalauréat Scientifique</h2>
+                                        <p>Spécialité Mathématiques et Sciences Physiques.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                </div>
-
-                <div class="parcours-card">
-                    <img src="assets/icons/educations-icon.png" alt="Icône Sécurité" class="parcours-card-icon">
-                    <div class="parcours-card-content">
-                        <h2>Expert en Cybersécurité</h2>
-                        <p>
-                            Audit et protection des réseaux, analyse de la sécurité.
-                        </p>
-                    </div>
-                </div>
+                </section>
             </div>
-        </div>
 
-        <!-- Section Éducation -->
-        <div class="parcours-education">
-            <div class="parcours-title">
-                <img src="assets/icons/educations-icon.png" alt="Icône Education" class="parcours-title-icon">
-                <h3>Éducation</h3>
-            </div>
-            <div class="parcours-cards">
-                <div class="parcours-card">
-                    <img src="assets/icons/github-icon.png" alt="Icône Education" class="parcours-card-icon">
-                    <div class="parcours-card-content">
-                        <h2>BTS Cybersécurité</h2>
-                        <p>
-                            Formation en cybersécurité, réseau et développement web.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="parcours-card">
-                    <img src="assets/icons/github-icon.png" alt="Icône Education" class="parcours-card-icon">
-                    <div class="parcours-card-content">
-                        <h2>Baccalauréat Scientifique</h2>
-                        <p>
-                            Spécialité Mathématiques et Sciences Physiques.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>            </div>
-
+            <!-- Onglet : Projets -->
             <div id="tab-projects" class="tab-content" style="display: none;">
-<section class="project-section">
-    <h2>Mes projets </h2>
+                <section class="project-section">
 
-    <div class="cards-container">
-        <div class="menu-card">
-            <img src="assets/images/test.png" alt="Projet 1" class="card-image">
-            <div class="card-content">
-                <h3>Contrôle de Drone</h3>
-                <p>Développement d'une interface web pour piloter des drones à distance.</p>
-                <a href="#" class="view-all">En savoir plus ➜</a>
+                    <!-- 1. LA GRILLE DES PROJETS -->
+                    <div id="projects-grid">
+                        <h2>Mes projets</h2>
+                        <div class="cards-container">
+                            <div class="menu-card">
+                                <img src="assets/images/drone.png" alt="Projet Drone" class="card-image">
+                                <div class="card-content">
+                                    <h3>Contrôle de Drone</h3>
+                                    <p>Interface web et bureau pour piloter des drones à distance.</p>
+                                    <a href="#" class="view-all" onclick="openProject('detail-drone'); return false;">En savoir plus ➜</a>
+                                </div>
+                            </div>
+
+                            <div class="menu-card">
+                                <img src="assets/images/festo.png" alt="Projet Festo" class="card-image">
+                                <div class="card-content">
+                                    <h3>Maintenance Prédictive</h3>
+                                    <p>Système backend IoT pour vérin pneumatique Festo.</p>
+                                    <a href="#" class="view-all" onclick="openProject('detail-festo'); return false;">En savoir plus ➜</a>
+                                </div>
+                            </div>
+                            <div class="menu-card">
+                                <img src="assets/images/codenpix.png" alt="Projet Festo" class="card-image">
+                                <div class="card-content">
+                                    <h3>Codenpix</h3>
+                                    <p>Système backend IoT pour vérin pneumatique Festo.</p>
+                                    <a href="#" class="view-all" onclick="openProject('detail-festo'); return false;">En savoir plus ➜</a>
+                                </div>
+                            </div>
+                            <div class="menu-card">
+                                <img src="assets/images/codenpix.png" alt="Projet Festo" class="card-image">
+                                <div class="card-content">
+                                    <h3>Codenpix</h3>
+                                    <p>Système backend IoT pour vérin pneumatique Festo.</p>
+                                    <a href="#" class="view-all" onclick="openProject('detail-festo'); return false;">En savoir plus ➜</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. LA VUE DÉTAIL DRONE -->
+                    <div id="detail-drone" class="project-detail" style="display: none;">
+                        <button class="back-button" onclick="closeProject('detail-drone')">⬅ Retour aux projets</button>
+                        
+                        <h2>Interface de Contrôle de Drone Tello</h2>
+                        <img src="assets/images/drone.png" alt="Interface Drone" class="detail-image">
+                        
+                        <div class="detail-content">
+                            <p><strong>Technologies :</strong> Python, PySide6, OpenCV, Sockets, djitellopy</p>
+                            <p>Développement d'une interface graphique de bureau permettant de piloter un drone en temps réel avec retour vidéo. Le système intègre des sockets pour la communication réseau et exploite OpenCV pour le traitement du flux vidéo en direct.</p>
+                        </div>
+                    </div>
+
+                    <!-- 3. LA VUE DÉTAIL FESTO -->
+                    <div id="detail-festo" class="project-detail" style="display: none;">
+                        <button class="back-button" onclick="closeProject('detail-festo')">⬅ Retour aux projets</button>
+                        
+                        <h2>Backend de Maintenance Prédictive Festo</h2>
+                        <img src="assets/images/festo.png" alt="Projet Festo" class="detail-image">
+                        
+                        <div class="detail-content">
+                            <p><strong>Technologies :</strong> PHP, MySQL, protocole MQTT</p>
+                            <p>Création d'une architecture backend chargée de récupérer et d'analyser les données télémétriques d'un vérin pneumatique pour anticiper les pannes matérielles.</p>
+                        </div>
+                    </div>
+
+                </section>
             </div>
-        </div>
-
-        <div class="menu-card">
-            <img src="assets/images/test.png" alt="Projet 2" class="card-image">
-            <div class="card-content">
-                <h3>Analyse de Sécurité</h3>
-                <p>Audit de sécurité et mise en œuvre de stratégies pour sécuriser les systèmes.</p>
-                <a href="#" class="view-all">En savoir plus ➜</a>
-            </div>
-        </div>
-        <div class="menu-card">
-            <img src="assets/images/test.png" alt="Projet 1" class="card-image">
-            <div class="card-content">
-                <h3>Contrôle de Drone</h3>
-                <p>Développement d'une interface web pour piloter des drones à distance.</p>
-                <a href="#" class="view-all">En savoir plus ➜</a>
-            </div>
-        </div>
-
-        <div class="menu-card">
-            <img src="assets/images/test.png" alt="Projet 2" class="card-image">
-            <div class="card-content">
-                <h3>Analyse de Sécurité</h3>
-                <p>Audit de sécurité et mise en œuvre de stratégies pour sécuriser les systèmes.</p>
-                <a href="#" class="view-all">En savoir plus ➜</a>
-            </div>
-        </div>
-
-    </div>
-</section>            </div>
-
-            <div id="tab-contact" class="tab-content" style="display: none;">
-<section id="contact" class="contact-section">
-    <h2 class="contact-title">Contactez-moi</h2>
-    <form action="https://formspree.io/f/mwppoaqg" method="POST" class="contact-form">
-        <div class="form-group">
-            <input type="text" id="name" name="name" placeholder=" " required>
-            <label for="name">Nom</label>
-
-        </div>
-
-        <div class="form-group">
-            <input type="email" id="email" name="email" placeholder=" " required>
-            <label for="email">Email</label>
-
-        </div>
-
-        <div class="form-group">
-            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
-            <label for="message">Message</label>
-
-        </div>
-
-        <button type="submit" class="contact-button">Envoyer</button>
-    </form>
-</section>            </div>
         </section>
 
-        <!-- Menu vertical de droite -->
+        <!-- Menu vertical de droite (Maintenant avec seulement 2 onglets) -->
         <aside id="side-nav">
             <div class="nav-links">
                 <a href="#about" data-target="tab-about" class="active">
                     <img src="assets/icons/user-icon.png" alt="Profil">
                     <span>Profil</span>
                 </a>
-                <a href="#parcours" data-target="tab-parcours">
-                    <img src="assets/icons/education-icon.png" alt="Parcours">
-                    <span>Parcours</span>
-                </a>
                 <a href="#projects" data-target="tab-projects">
                     <img src="assets/icons/projects-icon.png" alt="Projets">
                     <span>Projets</span>
-                </a>
-                <a href="#contact" data-target="tab-contact">
-                    <img src="assets/icons/contact-icon.png" alt="Contact">
-                    <span>Contact</span>
                 </a>
             </div>
         </aside>
     </main>
 
-    <!-- Script pour changer d'onglet instantanément sans recharger la page -->
-    <script>
-        const links = document.querySelectorAll('.nav-links a');
-        const tabs = document.querySelectorAll('.tab-content');
-
-        links.forEach(link => {
-            link.addEventListener('click', (e) => {
-                e.preventDefault();
-                const targetId = link.getAttribute('data-target');
-
-                tabs.forEach(tab => tab.style.display = 'none');
-                document.getElementById(targetId).style.display = 'block';
-
-                links.forEach(l => l.classList.remove('active'));
-                link.classList.add('active');
-            });
-        });
-    </script>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="assets/js/script.js"></script>
     <script src="assets/js/vanta.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/tabs.js"></script>
 </body>
 
 </html>
