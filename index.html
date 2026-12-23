@@ -20,7 +20,6 @@
                 <p class="job-title">Étudiant Ingénieur</p>
                 <img src="assets/images/esiee.png" alt="ESIEE" class="badge-icon">
 
-
                 <div class="social-links">
                     <a href="#"><img src="assets/icons/github-icon.png" alt="Github"></a>
                     <a href="#"><img src="assets/icons/linkedin-icon.png" alt="LinkedIn"></a>
@@ -60,171 +59,148 @@
             </aside>
         </div>
 
-        <!-- Colonne centrale : les onglets -->
+        <!-- Colonne centrale unique -->
         <section class="main-section">
-            
-<!-- Onglet : À propos + Parcours fusionnés -->
-            <div id="tab-about" class="tab-content">
-                
-                <!-- Partie 1 : À Propos (Ultra-court et orienté Alternance) -->
-                <section class="about-section">
-                    <h2>A Propos</h2>
-                    <p>
-                        Étudiant ingénieur à l'ESIEE Paris passionné par la cybersécurité et le développement full-stack, je possède déjà une solide expérience terrain en infrastructures réseaux et IoT. Je recherche activement une alternance pour mettre mon expertise technique au service de vos défis d'entreprise.
-                    </p>
-                </section>
 
-                <!-- Partie 2 : Le Parcours (Synthétisé pour éviter le scroll) -->
-                <section class="parcours-section" style="margin-top: 35px;">
-                    <h2>Mon parcours</h2>
+            <!-- 1. MON PARCOURS (Mini-cartes horizontales côte à côte) -->
+            <section class="parcours-section">
+                <h2>Mon parcours</h2>
 
-                    <div class="parcours-card-container">
-                        
-                        <!-- Colonne Expériences -->
-                        <div class="parcours-experiences">
-                            <div class="parcours-title">
-                                <h3>Expériences</h3>
+                <div class="mini-parcours-grid">
+                    <!-- Éducation -->
+                    <div class="mini-parcours-card">
+                        <img src="assets/images/esiee.png" alt="ESIEE" class="mini-card-icon contain">
+                        <div class="mini-card-body">
+                            <div class="mini-card-header">
+                                <h3>Cycle Ingénieur</h3>
+                                <span class="mini-tag tag-edu">En cours</span>
                             </div>
-                            
-                            <div class="parcours-cards">
-                                <!-- Carte 1 : Regroupement de tes projets techniques/réseaux -->
-                                <div class="parcours-card">
-                                    <img src="assets/icons/educations-icon.png" alt="Dev" class="parcours-card-icon">
-                                    <div class="parcours-card-content">
-                                        <h2>Développement & Réseaux</h2>
-                                        <p>Création d'API (PHP/JS), apps C++ et déploiement d'infrastructures (Cisco, VLAN, téléphonie IP).</p>
-                                    </div>
-                                </div>
-
-                                <!-- Carte 2 : Regroupement de tes expériences terrain (TAE / Studios) -->
-                                <div class="parcours-card">
-                                    <img src="assets/icons/security-icon.png" alt="IT" class="parcours-card-icon">
-                                    <div class="parcours-card-content">
-                                        <h2>Technicien IT & Support</h2>
-                                        <p>Gestion de parc (Studios Rue Boyer) et contrôle matériel selon les normes exigeantes (EDF / TAE).</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Colonne Éducation -->
-                        <div class="parcours-education">
-                            <div class="parcours-title">
-                                <h3>Éducation</h3>
-                            </div>
-                            
-                            <div class="parcours-cards">
-                                <!-- Carte 1 : L'école actuelle -->
-                                <div class="parcours-card">
-                                    <!-- J'ai mis le logo ESIEE ici pour illustrer ta formation -->
-                                    <img src="assets/images/esiee.png" alt="ESIEE" class="parcours-card-icon" style="object-fit: contain; padding: 2px;">
-                                    <div class="parcours-card-content">
-                                        <h2>Cycle Ingénieur (En cours)</h2>
-                                        <p>ESIEE Paris — Informatique, Cybersécurité et systèmes numériques.</p>
-                                    </div>
-                                </div>
-
-                                <!-- Carte 2 : Le background technique -->
-                                <div class="parcours-card">
-                                    <img src="assets/icons/github-icon.png" alt="BTS" class="parcours-card-icon">
-                                    <div class="parcours-card-content">
-                                        <h2>BTS CIEL (Cyber & Réseaux)</h2>
-                                        <p>Administration système, programmation IoT, bases de données et algorithmique.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                    </div>
-                </section>
-            </div>
-
-            <!-- Onglet : Projets -->
-            <div id="tab-projects" class="tab-content" style="display: none;">
-                <section class="project-section">
-
-                    <!-- 1. LA GRILLE DES PROJETS -->
-                    <div id="projects-grid">
-                        <h2>Mes projets</h2>
-                        <div class="cards-container">
-                            <div class="menu-card">
-                                <img src="assets/images/drone.png" alt="Projet Drone" class="card-image">
-                                <div class="card-content">
-                                    <h3>Contrôle de Drone</h3>
-                                    <p>Interface web et bureau pour piloter des drones à distance.</p>
-                                    <a href="#" class="view-all" onclick="openProject('detail-drone'); return false;">En savoir plus ➜</a>
-                                </div>
-                            </div>
-
-                            <div class="menu-card">
-                                <img src="assets/images/festo.png" alt="Projet Festo" class="card-image">
-                                <div class="card-content">
-                                    <h3>Maintenance Prédictive</h3>
-                                    <p>Système backend IoT pour vérin pneumatique Festo.</p>
-                                    <a href="#" class="view-all" onclick="openProject('detail-festo'); return false;">En savoir plus ➜</a>
-                                </div>
-                            </div>
-                            <div class="menu-card">
-                                <img src="assets/images/codenpix.png" alt="Projet Festo" class="card-image">
-                                <div class="card-content">
-                                    <h3>Codenpix</h3>
-                                    <p>Système backend IoT pour vérin pneumatique Festo.</p>
-                                    <a href="#" class="view-all" onclick="openProject('detail-festo'); return false;">En savoir plus ➜</a>
-                                </div>
-                            </div>
-                            <div class="menu-card">
-                                <img src="assets/images/codenpix.png" alt="Projet Festo" class="card-image">
-                                <div class="card-content">
-                                    <h3>Codenpix</h3>
-                                    <p>Système backend IoT pour vérin pneumatique Festo.</p>
-                                    <a href="#" class="view-all" onclick="openProject('detail-festo'); return false;">En savoir plus ➜</a>
-                                </div>
-                            </div>
+                            <p>ESIEE Paris — Cyber & Réseaux</p>
                         </div>
                     </div>
 
-                    <!-- 2. LA VUE DÉTAIL DRONE -->
-                    <div id="detail-drone" class="project-detail" style="display: none;">
-                        <button class="back-button" onclick="closeProject('detail-drone')">⬅ Retour aux projets</button>
-                        
-                        <h2>Interface de Contrôle de Drone Tello</h2>
-                        <img src="assets/images/drone.png" alt="Interface Drone" class="detail-image">
-                        
-                        <div class="detail-content">
-                            <p><strong>Technologies :</strong> Python, PySide6, OpenCV, Sockets, djitellopy</p>
-                            <p>Développement d'une interface graphique de bureau permettant de piloter un drone en temps réel avec retour vidéo. Le système intègre des sockets pour la communication réseau et exploite OpenCV pour le traitement du flux vidéo en direct.</p>
+                    <div class="mini-parcours-card">
+                        <img src="assets/icons/educations-icon.png" alt="ATS" class="mini-card-icon">
+                        <div class="mini-card-body">
+                            <div class="mini-card-header">
+                                <h3>CPGE ATS</h3>
+                                <span class="mini-tag tag-edu">2025–2026</span>
+                            </div>
+                            <p>Prépa Génie Industriel</p>
                         </div>
                     </div>
 
-                    <!-- 3. LA VUE DÉTAIL FESTO -->
-                    <div id="detail-festo" class="project-detail" style="display: none;">
-                        <button class="back-button" onclick="closeProject('detail-festo')">⬅ Retour aux projets</button>
-                        
-                        <h2>Backend de Maintenance Prédictive Festo</h2>
-                        <img src="assets/images/festo.png" alt="Projet Festo" class="detail-image">
-                        
-                        <div class="detail-content">
-                            <p><strong>Technologies :</strong> PHP, MySQL, protocole MQTT</p>
-                            <p>Création d'une architecture backend chargée de récupérer et d'analyser les données télémétriques d'un vérin pneumatique pour anticiper les pannes matérielles.</p>
+                    <div class="mini-parcours-card">
+                        <img src="assets/images/lramand.png" alt="BTS CIEL" class="mini-card-icon contain">
+                        <div class="mini-card-body">
+                            <div class="mini-card-header">
+                                <h3>BTS CIEL</h3>
+                                <span class="mini-tag tag-edu">Diplômé</span>
+                            </div>
+                            <p>Cybersécurité, Réseaux & IoT</p>
                         </div>
                     </div>
 
-                </section>
-            </div>
+                    <!-- Expériences -->
+                    <div class="mini-parcours-card">
+                        <img src="assets/icons/github-icon.png" alt="Dev & Réseaux" class="mini-card-icon">
+                        <div class="mini-card-body">
+                            <div class="mini-card-header">
+                                <h3>Dev & Réseaux</h3>
+                                <span class="mini-tag tag-exp">Expérience</span>
+                            </div>
+                            <p>APIs PHP/JS, C++, Cisco & VLAN</p>
+                        </div>
+                    </div>
+
+                    <div class="mini-parcours-card">
+                        <img src="assets/icons/security-icon.png" alt="IT & Support" class="mini-card-icon">
+                        <div class="mini-card-body">
+                            <div class="mini-card-header">
+                                <h3>Technicien IT</h3>
+                                <span class="mini-tag tag-exp">Expérience</span>
+                            </div>
+                            <p>Studios Rue Boyer & TAE (EDF)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. MES PROJETS -->
+            <section class="project-section" style="margin-top: 26px;">
+
+                <!-- Grille des projets -->
+                <div id="projects-grid">
+                    <h2>Mes projets</h2>
+                    <div class="cards-container">
+                        <div class="menu-card">
+                            <img src="assets/images/drone.png" alt="Projet Drone" class="card-image">
+                            <div class="card-content">
+                                <h3>Contrôle de Drone</h3>
+                                <p>Interface bureau pour piloter un drone Tello en temps réel.</p>
+                                <a href="#" class="view-all" onclick="openProject('detail-drone'); return false;">En savoir plus ➜</a>
+                            </div>
+                        </div>
+
+                        <div class="menu-card">
+                            <img src="assets/images/festo.png" alt="Projet Festo" class="card-image">
+                            <div class="card-content">
+                                <h3>Maintenance Prédictive</h3>
+                                <p>Système backend IoT pour vérin pneumatique Festo.</p>
+                                <a href="#" class="view-all" onclick="openProject('detail-festo'); return false;">En savoir plus ➜</a>
+                            </div>
+                        </div>
+
+                        <div class="menu-card">
+                            <img src="assets/images/codenpix.png" alt="Projet Codenpix" class="card-image">
+                            <div class="card-content">
+                                <h3>Codenpix NFC</h3>
+                                <p>Applications web liées à des cartes sans contact NFC.</p>
+                                <a href="#" class="view-all" onclick="openProject('detail-codenpix'); return false;">En savoir plus ➜</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vue détail : Drone -->
+                <div id="detail-drone" class="project-detail" style="display: none;">
+                    <button class="back-button" onclick="closeProject('detail-drone')">⬅ Retour aux projets</button>
+                    <h2>Interface de Contrôle de Drone Tello</h2>
+                    <img src="assets/images/drone.png" alt="Interface Drone" class="detail-image">
+                    <div class="detail-content">
+                        <p><strong>Technologies :</strong> Python, PySide6, OpenCV, Sockets, djitellopy</p>
+                        <p>Développement d'une interface graphique de bureau permettant de piloter un drone en temps réel avec retour vidéo. Le système intègre des sockets pour la communication réseau et exploite OpenCV pour le traitement du flux vidéo en direct.</p>
+                    </div>
+                </div>
+
+                <!-- Vue détail : Festo -->
+                <div id="detail-festo" class="project-detail" style="display: none;">
+                    <button class="back-button" onclick="closeProject('detail-festo')">⬅ Retour aux projets</button>
+                    <h2>Backend de Maintenance Prédictive Festo</h2>
+                    <img src="assets/images/festo.png" alt="Projet Festo" class="detail-image">
+                    <div class="detail-content">
+                        <p><strong>Technologies :</strong> PHP, MySQL, protocole MQTT</p>
+                        <p>Création d'une architecture backend chargée de récupérer et d'analyser les données télémétriques d'un vérin pneumatique pour anticiper les pannes matérielles.</p>
+                    </div>
+                </div>
+
+                <!-- Vue détail : Codenpix -->
+                <div id="detail-codenpix" class="project-detail" style="display: none;">
+                    <button class="back-button" onclick="closeProject('detail-codenpix')">⬅ Retour aux projets</button>
+                    <h2>Plateforme Web & Cartes NFC — Codenpix</h2>
+                    <img src="assets/images/codenpix.png" alt="Projet Codenpix" class="detail-image">
+                    <div class="detail-content">
+                        <p><strong>Technologies :</strong> PHP (Laravel), MySQL, HTML/CSS, Bootstrap</p>
+                        <p>Développement full-stack de deux applications web connectées à des cartes sans contact NFC (carte de visite numérique et système de fidélité multi-commerçants).</p>
+                    </div>
+                </div>
+
+            </section>
         </section>
 
-        <!-- Menu vertical de droite (Maintenant avec seulement 2 onglets) -->
+        <!-- Barre verticale de droite (conservée vide) -->
         <aside id="side-nav">
-            <div class="nav-links">
-                <a href="#about" data-target="tab-about" class="active">
-                    <img src="assets/icons/user-icon.png" alt="Profil">
-                    <span>Profil</span>
-                </a>
-                <a href="#projects" data-target="tab-projects">
-                    <img src="assets/icons/projects-icon.png" alt="Projets">
-                    <span>Projets</span>
-                </a>
-            </div>
+            <div class="nav-links"></div>
         </aside>
     </main>
 
