@@ -390,16 +390,21 @@ body {
 .tech-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 5px;
+  align-items: center;
+  gap: 6px;
 }
 
 .tech-tags span {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  background-color: var(--surface-tag);
-  color: var(--accent-navy);
-  padding: 2px 7px;
-  border-radius: 4px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.tech-tags span:not(:last-child)::after {
+  content: "•";
+  margin-left: 6px;
+  color: #cbd5e1;
 }
 
 /* --- A. Projet à la une --- */
