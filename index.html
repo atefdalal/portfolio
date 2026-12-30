@@ -12,7 +12,7 @@
     <div id="vanta-bg"></div>
 
     <main class="main-container">
-        <!-- Colonne profil gauche avec rappel bleu ciel -->
+        <!-- left profile -->
         <div id="profile-container">
             <aside class="profile-section">
                 <div class="profile-top">
@@ -20,10 +20,10 @@
                     <h2 id="atefdalal">Atef Dalal</h2>
                     <div class="profile-subtitle">
                         <p class="degree-line">Élève-ingénieur • <strong>ESIEE Paris</strong></p>
-                        <p class="specialty-line">Filière Réseaux, Sécurité & IoT</p>
+                        <!--<p class="specialty-line">Filière Réseaux, Sécurité & IoT</p>-->
                     </div>
 
-                    <!-- Contact compact en 3 petites icônes (hover vers le bas) -->
+                    <!-- Contact -->
                     <div class="contact-icons">
                         <div class="contact-icon-btn" data-tooltip="atef.dalal2005@gmail.com" aria-label="Email">
                             <img src="assets/icons/mail-icon.png" alt="Email">
@@ -46,7 +46,7 @@
                     <ul class="sidebar-list parcours-list">
                         <li><strong>Cycle Ingénieur - ESIEE Paris</strong></li>
                         <li><strong>CPGE ATS Génie Industriel</strong></li>
-                        <li><strong>BTS Cybersécurité & Réseaux</strong></li>
+                        <li><strong>BTS CIEL-IR</strong></li>
                         <li><strong>BAC PRO Systèmes Numériques</strong></li>
                     </ul>
                 </div>
@@ -55,10 +55,10 @@
                 <div class="sidebar-section">
                     <h3 class="sidebar-title">Stages</h3>
                     <ul class="sidebar-list stages-list">
-                        <li><span>2024</span><strong>Dev Full-Stack - Codenpix</strong></li>
-                        <li><span>2023</span><strong>Technicien IT - TAE</strong></li>
-                        <li><span>2023</span><strong>Technicien - Merlin Informatique</strong></li>
-                        <li><span>2022</span><strong>Assistant - Studios Rue Boyer</strong></li>
+                        <li><span>2024</span><strong>Développeur Full Stack <em>- Codenpix</em></strong></li>
+                        <li><span>2023</span><strong>Technicien SAV & Matériel <em>- TAE</em></strong></li>
+                        <li><span>2023</span><strong>Technicien <em>- Merlin Informatique</em></strong></li>
+                        <li><span>2022</span><strong>Assistant <em>- Studios Rue Boyer</em></strong></li>
                     </ul>
                 </div>
 
@@ -66,76 +66,84 @@
                 <div class="sidebar-section">
                     <h3 class="sidebar-title">Tech</h3>
                     <p class="tech-text">
-                        Python • C • Réseaux • MQTT / TLS • HTML/CSS • Laravel • Git • Wireshark
+                        Python • C • Réseaux • HTML/CSS • Laravel • Git • SQL
                     </p>
                 </div>
             </aside>
         </div>
 
-        <!-- Colonne centrale (100 % dédiée aux projets) -->
+        <!-- MAIN -->
         <section class="main-section">
             <div class="project-section">
                 <div id="projects-grid">
 
-                    <!-- Projet principal mis en avant -->
+                    <!-- Main project -->
                     <div class="featured-block">
-                        <h2>Projet à la une</h2>
+                        <h2>À la une</h2>
 
                         <article class="featured-card" onclick="openProject('detail-festo')">
                             <div class="featured-img-box">
-                                <img src="assets/images/festo.png" alt="Projet Maintenance Prédictive Festo">
+                                <img src="assets/images/festo.png" alt="Graphique temps réel des temps de réaction et de course du vérin Festo">
                             </div>
                             <div class="featured-content">
                                 <div class="featured-top">
-                                    <h3>Maintenance Prédictive d'un Vérin Festo</h3>
-                                    <p>Déploiement d'une infrastructure serveur sous Linux (VM Lubuntu) avec broker MQTT sécurisé (authentification + TLS), API REST PHP et pilotage à distance via passerelle Web -> MQTT.</p>
+                                    <h3>Maintenance prédictive d'un vérin Festo</h3>
+                                    <p>Supervision d'un équipement industriel pour détecter les pannes avant qu'elles n'arrivent et envoyer des alertes sur le web.</p>
                                 </div>
                                 <div class="featured-bottom">
                                     <div class="tech-tags">
-                                        <span>Linux</span>
-                                        <span>MQTT / TLS</span>
-                                        <span>API REST PHP</span>
+                                        <span>MQTT</span>
                                         <span>MySQL</span>
+                                        <span>PHP</span>
+                                        <span>API REST</span>
+                                        <span>HTML/CSS</span>
+                                        <span>Linux</span>
                                     </div>
                                 </div>
                             </div>
                         </article>
                     </div>
 
-                    <!-- Grille des 3 autres projets -->
+                    <!-- Other projects -->
                     <div class="other-projects-block">
                         <h2>Autres réalisations</h2>
 
                         <div class="cards-container">
                             <!-- Carte 1 : Drone -->
                             <article class="menu-card" onclick="openProject('detail-drone')">
-                                <img src="assets/images/drone.png" alt="Projet Drone" class="card-image">
+                                <div class="card-image-wrap">
+                                    <img src="assets/images/drone.png" alt="Interface PC de pilotage du drone DJI Tello" class="card-image">
+                                </div>
                                 <div class="card-content">
                                     <div>
-                                        <h3>Contrôle de Drone Tello</h3>
-                                        <p>Interface desktop temps réel avec commandes de vol par sockets UDP et retour vidéo OpenCV.</p>
+                                        <h3>Pilotage d'un drone Tello</h3>
+                                        <p>Conception de l'interface d'une application PC de pilotage d'un drone  </p>
                                     </div>
                                     <div class="card-footer">
                                         <div class="tech-tags">
                                             <span>Python</span>
-                                            <span>PySide6</span>
-                                            <span>OpenCV</span>
+                                            <span>Qt Designer</span>
+                                            <span>Canva</span>
+
                                         </div>
                                     </div>
                                 </div>
                             </article>
 
-                            <!-- Carte 2 : Codenpix -->
+                            <!-- Card 2 : Codenpix -->
                             <article class="menu-card" onclick="openProject('detail-codenpix')">
-                                <img src="assets/images/codenpix.png" alt="Projet Codenpix" class="card-image">
+                                <div class="card-image-wrap">
+                                    <img src="assets/images/codenpix.png" alt="Application web et cartes sans contact NFC" class="card-image">
+                                </div>
                                 <div class="card-content">
                                     <div>
-                                        <h3>Application  Web & NFC</h3>
+                                        <h3>Cartes NFC : visite & fidélité</h3>
                                         <p>Carte de visite numérique et système de fidélité multi-commerçants couplés à des puces NFC.</p>
                                     </div>
                                     <div class="card-footer">
                                         <div class="tech-tags">
                                             <span>Laravel</span>
+                                            <span>Bootstrap</span>
                                             <span>MySQL</span>
                                             <span>NFC</span>
                                         </div>
@@ -143,12 +151,14 @@
                                 </div>
                             </article>
 
-                            <!-- Carte 3 : Lab Réseau & Sécurité -->
+                            <!-- Card 3 : Lab Réseau & Sécurité -->
                             <article class="menu-card" onclick="openProject('detail-lab')">
-                                <img src="assets/images/soon.png" alt="Projet Personnel" class="card-image">
+                                <div class="card-image-wrap">
+                                    <img src="assets/images/soon.png" alt="Projet personnel Lab Réseau et Sécurité" class="card-image">
+                                </div>
                                 <div class="card-content">
                                     <div>
-                                        <h3>Lab Perso Réseau & Sécurité</h3>
+                                        <h3>Lab perso</h3>
                                         <p>--</p>
                                     </div>
                                     <div class="card-footer">
@@ -162,18 +172,17 @@
                             </article>
                         </div>
                     </div>
-
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- MODALE CENTRÉE AVEC FLOU LÉGER -->
+    <!--  -->
     <div id="project-modal-overlay" class="modal-overlay" onclick="handleOverlayClick(event)">
         <div class="modal-card" role="dialog" aria-modal="true">
             <button type="button" class="modal-close-btn" onclick="closeProject()" aria-label="Fermer">✕</button>
 
-            <!-- Détail Parcours -->
+            <!-- Parcours Details -->
             <div id="detail-parcours" class="project-detail" style="display: none;">
                 <h2>Parcours</h2>
                 <div class="parcours-modal-list">
@@ -181,7 +190,7 @@
                         <span class="parcours-modal-year">2026 - 2029</span>
                         <div>
                             <h4>Cycle Ingénieur - ESIEE Paris</h4>
-                            <!--<p>Filière Réseaux, Sécurité & IoT • Université Gustave Eiffel</p>-->
+                            <p>Noisy-le-Grand (93)</p>
                         </div>
                     </div>
                     <div class="parcours-modal-item">
@@ -194,94 +203,193 @@
                     <div class="parcours-modal-item">
                         <span class="parcours-modal-year">2023 - 2025</span>
                         <div>
-                            <h4>BTS Cybersécurité, Informatique et réseaux, Électronique (CIEL)</h4>
-                            <p>Option Informatique et Réseaux (IR)</p>
+                            <h4>BTS Cybersécurité, Informatique et réseaux, Électronique (CIEL-IR)</h4>
+                            <p>Option Informatique et Réseaux (IR) • Lycée Louis Armand à Nogent-sur-marne (94)</p>
                         </div>
                     </div>
                     <div class="parcours-modal-item">
                         <span class="parcours-modal-year">2021 - 2023</span>
                         <div>
                             <h4>Bac Pro Systèmes Numériques</h4>
-                            <p>Option Réseaux Informatique et Systèmes Communicants (RISC)</p>
+                            <p>Option Réseaux Informatique et Systèmes Communicants (RISC) • Lycée Louis Armand à Nogent-sur-marne (94)</p>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Détail Festo -->
+            <!-- Festo Details -->
             <div id="detail-festo" class="project-detail" style="display: none;">
-                <h2>Maintenance Prédictive d'un Vérin Festo</h2>
-                <img src="assets/images/festo.png" alt="Projet Festo" class="detail-image">
-                <div class="detail-content">
-                    <p><strong>Technologies :</strong> Linux (VM Lubuntu), Apache2, PHP, MySQL, Mosquitto (MQTT), HTTPS/TLS</p>
-                    <p>Déploiement complet de l'infrastructure serveur et développement du backend permettant de collecter en temps réel la télémétrie d'un vérin pneumatique. Mise en place de l'authentification du broker MQTT, du chiffrement TLS, de la protection contre les injections SQL et d'une passerelle Web -> MQTT pour commander le vérin à distance.</p>
+                <h2>Maintenance prédictive d'un vérin Festo</h2>
+
+                <!-- Header -->
+                <div class="project-editorial-header">
+                    <p class="project-context-line">
+                        Projet de BTS réalisé sur 6 mois en équipe de 4 à partir d’un kit industriel prêté par Festo.
+                    </p>
+                    <p class="project-team-line">
+                        L'objectif est de surveiller l'usure d'un vérin pneumatique en mesurant ses temps de réaction et de course à chaque cycle, afin de détecter toute dérive mécanique avant la panne et de permettre un pilotage à distance depuis une interface web.
+                    </p>
+                    <p class="project-team-line">
+                        Le projet reposait sur quatre composants : la passerelle IoT (Modbus vers MQTT), l’interface web de visualisation, l’application de monitoring/alertes et <span class="highlight-blue">l’infrastructure serveur/back-end.</span>
+                    </p>
                 </div>
+
+                <!-- Matériel -->
+                <section class="modal-section">
+                    <h3 class="detail-section-subtitle">Le matériel</h3>
+
+                    <div class="hardware-grid">
+                        <figure class="hardware-figure">
+                            <figcaption class="hardware-title">Partie vérin</figcaption>
+                            <img src="assets/images/festo-materiel-verin.png" alt="Partie opérative : vérin pneumatique Festo et capteurs" loading="lazy" onclick="openLightbox(this)">
+                        </figure>
+
+                        <figure class="hardware-figure">
+                            <figcaption class="hardware-title">Partie contrôle</figcaption>
+                            <img src="assets/images/festo-materiel-controle.png" alt="Partie contrôle : automate Festo et passerelle Raspberry Pi" loading="lazy" onclick="openLightbox(this)">
+                        </figure>
+                    </div>
+
+                    <!-- arrows colors -->
+                    <ul class="color-legend" aria-label="Légende des repères couleur sur les photos">
+                        <li><span class="legend-dot dot-red"></span>Vérin pneumatique</li>
+                        <li><span class="legend-dot dot-yellow"></span>Chariot</li>
+                        <li><span class="legend-dot dot-blue"></span>Capteurs de position</li>
+                        <li><span class="legend-dot dot-green"></span>Vannes simulation de fuite</li>
+                        <li><span class="legend-dot dot-purple"></span>Afficheurs (gauche) & PC contrôleur Festo (droite)</li>
+                    </ul>
+                </section>
+
+                <!-- Réalisations -->
+                <section class="modal-section">
+                    <h3 class="detail-section-subtitle">Ce que j'ai réalisé</h3>
+                    <ul class="project-actions-list">
+                        <li>Serveur Linux (VM Lubuntu): Apache2, MySQL, broker Mosquitto</li>
+                        <li>Base de données (4 tables) et du client MQTT PHP</li>
+                        <li>Association de chaque alerte à sa mesure capteur via le timestamp</li>
+                        <li>API REST (12 routes GET) et passerelle Web → MQTT pour piloter le vérin</li>
+                        <li>Authentification du broker, requêtes préparées, hachage, HTTPS</li>
+                    </ul>
+                </section>
+
+                <!-- aperçu -->
+                <section class="modal-section modal-section-last">
+                    <h3 class="detail-section-subtitle">Aperçus</h3>
+
+                    <div class="proofs-grid">
+                        <figure class="proof-item proof-wide">
+                            <img src="assets/images/festo-1-deploiement.png" alt="Diagramme de déploiement complet reliant le kit Festo, la Raspberry Pi, le broker MQTT, le serveur Linux et le site web" loading="lazy" onclick="openLightbox(this)">
+                            <figcaption><span class="step-num">1</span> Chaîne complète</figcaption>
+                        </figure>
+
+                        <figure class="proof-item">
+                            <img src="assets/images/festo-2-infrastructure.png" alt="Architecture logicielle de la machine virtuelle Linux hébergeant Apache2, MySQL, Mosquitto et les scripts PHP" loading="lazy" onclick="openLightbox(this)">
+                            <figcaption><span class="step-num">2</span> VM Linux</figcaption>
+                        </figure>
+
+                        <figure class="proof-item">
+                            <img src="assets/images/festo-3-bdd.png" alt="Schéma relationnel de la base de données MySQL à 4 tables : user, verin, sensor_data et alert" loading="lazy" onclick="openLightbox(this)">
+                            <figcaption><span class="step-num">3</span> 4 tables : user, verin, sensor_data, alert</figcaption>
+                        </figure>
+
+                        <figure class="proof-item">
+                            <img src="assets/images/festo-4-sequence-alertes.png" alt="Diagramme de séquence illustrant la réception des données et l'association des alertes par timestamp" loading="lazy" onclick="openLightbox(this)">
+                            <figcaption><span class="step-num">4</span> Relier chaque alerte à sa mesure par le timestamp</figcaption>
+                        </figure>
+
+                        <figure class="proof-item">
+                            <img src="assets/images/festo-5-pilotage-ordre.png" alt="Bouton Actionner sur l'interface web et diagramme de séquence de la passerelle Web vers MQTT sur le topic /ordre" loading="lazy" onclick="openLightbox(this)">
+                            <figcaption><span class="step-num">5</span> Clic → POST → PHP → MQTT /ordre → vérin</figcaption>
+                        </figure>
+
+                        <figure class="proof-item">
+                            <img src="assets/images/festo-6-api-json.png" alt="Réponse JSON renvoyée par la route GET /health-bar de l'API REST PHP" loading="lazy" onclick="openLightbox(this)">
+                            <figcaption><span class="step-num">6</span> API REST : 12 routes GET, réponses en JSON</figcaption>
+                        </figure>
+
+                        <figure class="proof-item">
+                            <img src="assets/images/festo-7-securite-sqli.png" alt="Comparatif avant et après correction de l'injection SQL par requêtes préparées PDO et hachage des mots de passe" loading="lazy" onclick="openLightbox(this)">
+                            <figcaption><span class="step-num">7</span> Injection SQL corrigée, mots de passe hachés</figcaption>
+                        </figure>
+                    </div>
+                </section>
             </div>
 
-            <!-- Détail Drone -->
+            <!-- Drone details -->
             <div id="detail-drone" class="project-detail" style="display: none;">
-                <h2>Interface de Contrôle de Drone Tello</h2>
-                <img src="assets/images/drone.png" alt="Interface Drone" class="detail-image">
+                <h2>Design d'Interface — Drone Tello</h2>
 
-                <div class="detail-content">
-                    <p><strong>Technologies :</strong> Python, PySide6, Qt Designer, OpenCV, Sockets UDP, djitellopy</p>
-                    <p>Conception d'une application desktop permettant de piloter un drone DJI Tello en temps réel (décollage, rotations, déplacements) avec retour caméra traité via OpenCV et affichage des données de vol.</p>
+                <!-- Header -->
+                <div class="project-editorial-header">
+                    <p class="project-context-line">
+                        Projet réalisé en binôme : conception de l'interface PC de pilotage d'un drone DJI Tello.
+                    </p>
+                    <p class="project-team-line">
+                        Le projet reposait sur deux volets : la communication réseau et le traitement vidéo avec le drone (réalisés par mon coéquipier) et <span class="highlight-blue">la conception complète de l'interface graphique (ma part).</span>
+                    </p>
                 </div>
+
+                <!-- presentation of the interface -->
+                <section class="modal-section">
+                    <h3 class="detail-section-subtitle">L'interface & l'ergonomie</h3>
+                    <p class="section-intro-text">
+                        L'interface regroupe le retour vidéo du drone, les commandes directionnelles, les contrôles de rotation ainsi que les actions décollage et atterrissage.</p>
+                </section>
+
+                <!-- roles -->
+                <section class="modal-section">
+                    <h3 class="detail-section-subtitle">Répartition du travail</h3>
+                    <ul class="project-actions-list">
+                        <li>Conception de l'interface sous <strong>Qt Designer</strong> (zones vidéo, commandes de vol, rotations) · création des icônes sur <strong>Canva</strong> et de la charte bleue · conversion de l'interface en code Python pour l'intégrer à l'application.</li>
+                        <li>Stack du projet : Python, sockets UDP, OpenCV, djitellopy.</li>
+                    </ul>   
+                </section>
+
+                <!-- Galerie des aperçus -->
+                <section class="modal-section modal-section-last">
+                    <h3 class="detail-section-subtitle">Aperçus</h3>
+
+                    <div class="proofs-grid">
+                        <figure class="proof-item proof-wide">
+                            <img src="assets/images/drone.png" alt="Interface finale Tello Controller sous Qt Designer avec zone vidéo et commandes de vol" loading="lazy" onclick="openLightbox(this)">
+                            <figcaption><span class="step-num">1</span> Interface finale (Qt Designer)</figcaption>
+                        </figure>
+
+                        <figure class="proof-item">
+                            <img src="assets/images/drone-icones.png" alt="Planche d'icônes de pilotage créées sur Canva : chevrons, décollage, atterrissage, caméra et manette" loading="lazy" onclick="openLightbox(this)">
+                            <figcaption><span class="step-num">2</span> Planche d'icônes créées sur Canva</figcaption>
+                        </figure>
+                    </div>
+                </section>
             </div>
 
-            <!-- Détail Codenpix -->
+            <!-- Codenpix details -->
             <div id="detail-codenpix" class="project-detail" style="display: none;">
-                <h2>Application  Web & Cartes Sans Contact NFC</h2>
-                <img src="assets/images/codenpix.png" alt="Projet Codenpix" class="detail-image">
+                <h2>Application Web & Cartes Sans Contact NFC</h2>
+                <img src="assets/images/codenpix.png" alt="Projet Codenpix cartes sans contact NFC" class="detail-image">
                 <div class="detail-content">
                     <p><strong>Technologies :</strong> PHP (Laravel), MySQL, HTML/CSS, Bootstrap, NFC</p>
                     <p>Développement full-stack de deux applications web associées à des cartes sans contact NFC : une carte de visite numérique avec partage instantané des coordonnées sur smartphone, et un système centralisé de fidélité multi-commerçants.</p>
                 </div>
             </div>
 
-            <!-- Détail Lab Réseau -->
+            <!-- Lab Réseau details -->
             <div id="detail-lab" class="project-detail" style="display: none;">
                 <h2>Lab Personnel : Architecture Réseau & Sécurité</h2>
                 <div class="detail-content">
-                    <!--<p><strong>Environnement : ...</p>-->
                     <p>...</p>
                 </div>
             </div>
         </div>
     </div>
 
-    <script src="assets/js/vanta.js"></script>
+    <!-- LIGHTBOX POUR AGRANDIR LES SCHÉMAS / PHOTOS -->
+    <div id="image-lightbox" class="lightbox-overlay" onclick="closeLightbox()">
+        <button type="button" class="lightbox-close-btn" onclick="closeLightbox()" aria-label="Fermer l'aperçu">✕</button>
+        <img id="lightbox-img" src="" alt="">
+        <p id="lightbox-caption"></p>
+    </div>
+
     <script src="assets/js/script.js"></script>
-    <script>
-        function openProject(detailId) {
-            const overlay = document.getElementById('project-modal-overlay');
-            document.querySelectorAll('.project-detail').forEach(el => el.style.display = 'none');
-            const target = document.getElementById(detailId);
-            if (target && overlay) {
-                target.style.display = 'block';
-                overlay.classList.add('active');
-                overlay.querySelector('.modal-card').scrollTop = 0;
-            }
-        }
-
-        function closeProject() {
-            const overlay = document.getElementById('project-modal-overlay');
-            if (overlay) overlay.classList.remove('active');
-            document.querySelectorAll('.project-detail').forEach(el => el.style.display = 'none');
-        }
-
-        function handleOverlayClick(event) {
-            if (event.target.id === 'project-modal-overlay') {
-                closeProject();
-            }
-        }
-
-        document.addEventListener('keydown', (event) => {
-            if (event.key === 'Escape') {
-                closeProject();
-            }
-        });
-    </script>
 </body>
-
 </html>
