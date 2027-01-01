@@ -46,19 +46,22 @@
                     <ul class="sidebar-list parcours-list">
                         <li><strong>Cycle Ingénieur - ESIEE Paris</strong></li>
                         <li><strong>CPGE ATS Génie Industriel</strong></li>
-                        <li><strong>BTS CIEL-IR</strong></li>
+                        <li><strong>BTS Informatique et Réseaux</strong></li>
                         <li><strong>BAC PRO Systèmes Numériques</strong></li>
                     </ul>
                 </div>
 
                 <!-- 2. STAGES -->
                 <div class="sidebar-section">
-                    <h3 class="sidebar-title">Stages</h3>
+                    <div class="sidebar-header">
+                        <h3 class="sidebar-title">Stages</h3>
+                        <button type="button" class="sidebar-detail-btn" onclick="openProject('detail-stages')">Détails</button>
+                    </div>
                     <ul class="sidebar-list stages-list">
-                        <li><span>2024</span><strong>Développeur Full Stack <em>- Codenpix</em></strong></li>
-                        <li><span>2023</span><strong>Technicien SAV & Matériel <em>- TAE</em></strong></li>
-                        <li><span>2023</span><strong>Technicien <em>- Merlin Informatique</em></strong></li>
-                        <li><span>2022</span><strong>Assistant <em>- Studios Rue Boyer</em></strong></li>
+                        <li><strong>Développeur Full Stack <em>- Codenpix</em></strong></li>
+                        <li><strong>Technicien SAV & Matériel <em>- TAE</em></strong></li>
+                        <li><strong>Technicien <em>- Merlin Informatique</em></strong></li>
+                        <li><strong>Assistant <em>- Studios Rue Boyer</em></strong></li>
                     </ul>
                 </div>
 
@@ -88,7 +91,7 @@
                             <div class="featured-content">
                                 <div class="featured-top">
                                     <h3>Maintenance prédictive d'un vérin Festo</h3>
-                                    <p>Supervision d'un équipement industriel pour détecter les pannes avant qu'elles n'arrivent et envoyer des alertes sur le web.</p>
+                                    <p>Mise en place d'un système de supervision d'un équipement industriel permettant de collecter des données, de les stocker et de déclencher des alertes consultables depuis une interface web.</p>
                                 </div>
                                 <div class="featured-bottom">
                                     <div class="tech-tags">
@@ -217,6 +220,41 @@
                 </div>
             </div>
 
+            <!-- Stages Details -->
+<div id="detail-stages" class="project-detail" style="display: none;">
+    <h2>Stages</h2>
+    <div class="parcours-modal-list">
+        <div class="parcours-modal-item">
+            <span class="parcours-modal-year">2024</span>
+            <div>
+                <h4>Développeur Full-Stack • Codenpix</h4>
+                <p>Développement d'applications web (Laravel, Bootstrap, MySQL) couplées à des cartes sans contact NFC : carte de visite numérique et système de fidélité multi-commerçants.</p>
+            </div>
+        </div>
+        <div class="parcours-modal-item">
+            <span class="parcours-modal-year">2023</span>
+            <div>
+                <h4>Technicien SAV & Matériel • TAE</h4>
+                <p>Reconditionnement d'ordinateurs fixes et portables, installation logicielle et support technique client.</p>
+            </div>
+        </div>
+        <div class="parcours-modal-item">
+            <span class="parcours-modal-year">2023</span>
+            <div>
+                <h4>Technicien • Merlin Informatique</h4>
+                <p>Préparation, diagnostic matériel et réparation de postes informatiques.</p>
+            </div>
+        </div>
+        <div class="parcours-modal-item">
+            <span class="parcours-modal-year">2022</span>
+            <div>
+                <h4>Assistant Polyvalent • Studios Rue Boyer</h4>
+                <p>Câblage réseau (RJ45) et audio (XLR), brassage en baie et maintenance d'ordinateurs Mac et PC.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
             <!-- Festo Details -->
             <div id="detail-festo" class="project-detail" style="display: none;">
                 <h2>Maintenance prédictive d'un vérin Festo</h2>
@@ -230,7 +268,7 @@
                         L'objectif est de surveiller l'usure d'un vérin pneumatique en mesurant ses temps de réaction et de course à chaque cycle, afin de détecter toute dérive mécanique avant la panne et de permettre un pilotage à distance depuis une interface web.
                     </p>
                     <p class="project-team-line">
-                        Le projet reposait sur quatre composants : la passerelle IoT (Modbus vers MQTT), l’interface web de visualisation, l’application de monitoring/alertes et <span class="highlight-blue">l’infrastructure serveur/back-end.</span>
+                        Le projet reposait sur quatre composants : Une passerelle Raspberry Pi assurant la communication entre les protocoles Modbus et MQTT, une interface web de visualisation, une application dédiée au monitoring et à la gestion des alertes, ainsi qu'une <span class="highlight-blue">infrastructure serveur et back-end.</span>
                     </p>
                 </div>
 
@@ -264,11 +302,11 @@
                 <section class="modal-section">
                     <h3 class="detail-section-subtitle">Ce que j'ai réalisé</h3>
                     <ul class="project-actions-list">
-                        <li>Serveur Linux (VM Lubuntu): Apache2, MySQL, broker Mosquitto</li>
-                        <li>Base de données (4 tables) et du client MQTT PHP</li>
-                        <li>Association de chaque alerte à sa mesure capteur via le timestamp</li>
-                        <li>API REST (12 routes GET) et passerelle Web → MQTT pour piloter le vérin</li>
-                        <li>Authentification du broker, requêtes préparées, hachage, HTTPS</li>
+                        <li> <strong>Infrastructure serveur : </strong>installation et configuration d'une VM Lubuntu avec Apache2, MySQL et Mosquitto.</li>
+                        <li><strong>Base de données : </strong>conception d'une base MySQL de quatre tables et intégration d'un client MQTT en PHP.</li>
+                        <li><strong>Gestion des données : </strong>association des alertes aux mesures des capteurs à l'aide d'horodatages.</li>
+                        <li><strong>Communication : </strong>développement d'une API HTTP exposant douze routes GET et d'une passerelle Web–MQTT pour le pilotage du vérin.</li>
+                        <li><strong>Sécurisation : </strong>authentification du broker MQTT, utilisation de requêtes SQL préparées, hachage des mots de passe et configuration HTTPS.</li>
                     </ul>
                 </section>
 
@@ -322,27 +360,28 @@
                 <!-- Header -->
                 <div class="project-editorial-header">
                     <p class="project-context-line">
-                        Projet réalisé en binôme : conception de l'interface PC de pilotage d'un drone DJI Tello.
+                        Projet réalisé en binôme : développement d'une application PC permettant de contrôler un drone DJI Tello et d'afficher son retour caméra.
                     </p>
                     <p class="project-team-line">
-                        Le projet reposait sur deux volets : la communication réseau et le traitement vidéo avec le drone (réalisés par mon coéquipier) et <span class="highlight-blue">la conception complète de l'interface graphique (ma part).</span>
+                        Le projet se divisait en deux parties : la communication réseau et le flux vidéo (gérés par mon coéquipier) et <span class="highlight-blue">la création de l'interface graphique.</span>
                     </p>
                 </div>
 
                 <!-- presentation of the interface -->
                 <section class="modal-section">
-                    <h3 class="detail-section-subtitle">L'interface & l'ergonomie</h3>
+                    <h3 class="detail-section-subtitle">Le poste de pilotage</h3>
                     <p class="section-intro-text">
-                        L'interface regroupe le retour vidéo du drone, les commandes directionnelles, les contrôles de rotation ainsi que les actions décollage et atterrissage.</p>
+                        L'écran centralise le retour vidéo en direct à gauche et regroupe toutes les commandes à droite (connexion IP, décollage, atterrissage, déplacements et rotations).</p>
                 </section>
 
                 <!-- roles -->
                 <section class="modal-section">
-                    <h3 class="detail-section-subtitle">Répartition du travail</h3>
+                    <h3 class="detail-section-subtitle">Ce que j'ai réalisé</h3>
                     <ul class="project-actions-list">
-                        <li>Conception de l'interface sous <strong>Qt Designer</strong> (zones vidéo, commandes de vol, rotations) · création des icônes sur <strong>Canva</strong> et de la charte bleue · conversion de l'interface en code Python pour l'intégrer à l'application.</li>
-                        <li>Stack du projet : Python, sockets UDP, OpenCV, djitellopy.</li>
-                    </ul>   
+                        <li>Structuration des zones et widgets sous <strong>Qt Designer</strong></li>
+                        <li>Création des icônes sur <strong>Canva</strong></li>
+                        <li>Stack du projet : Python, PySide6, sockets UDP, OpenCV, djitellopy</li>
+                    </ul>
                 </section>
 
                 <!-- Galerie des aperçus -->
@@ -352,12 +391,12 @@
                     <div class="proofs-grid">
                         <figure class="proof-item proof-wide">
                             <img src="assets/images/drone.png" alt="Interface finale Tello Controller sous Qt Designer avec zone vidéo et commandes de vol" loading="lazy" onclick="openLightbox(this)">
-                            <figcaption><span class="step-num">1</span> Interface finale (Qt Designer)</figcaption>
+                            <figcaption><span class="step-num">1</span> Interface </figcaption>
                         </figure>
 
                         <figure class="proof-item">
                             <img src="assets/images/drone-icones.png" alt="Planche d'icônes de pilotage créées sur Canva : chevrons, décollage, atterrissage, caméra et manette" loading="lazy" onclick="openLightbox(this)">
-                            <figcaption><span class="step-num">2</span> Planche d'icônes créées sur Canva</figcaption>
+                            <figcaption><span class="step-num">2</span> Icônes créées sur Canva</figcaption>
                         </figure>
                     </div>
                 </section>
